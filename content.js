@@ -40,7 +40,7 @@ const CONTENT = {
 
     founded: "2025",   // DRAFT, inferred: the earliest dated project file is a
                        // December 2025 memo, and the founder started at CMC that autumn.
-    memberCount: "8",
+    memberCount: "11",
     contactEmail: "claremontaerospacedefense@gmail.com",
     domain: "claremontaerospacedefense.com",
 
@@ -257,6 +257,31 @@ const CONTENT = {
       why: "I wanted a chance to contribute to real defense companies.", practice: "policy", school: "CMC", year: "'29",
       role: "",
       bio: "Andrew studies International Relations at CMC and is a cadet in U.S. Army ROTC. He brings a working understanding of how the military operates as a customer, from doctrine to procurement, and supports CADA clients on the policy side by mapping the regulatory and geopolitical context defense companies need to navigate."
+    },
+    {
+      name: "Rohan Bedekar",
+      linkedin: "https://www.linkedin.com/in/rohan-bedekar-profile/",
+      photo: "assets/people/rohan-bedekar.jpg",
+      why: "I joined CADA because I wanted to interact with intelligent founders who had our country's best interests at the forefront of their mission. I also wanted to learn how policy, finance, and engineering intersect in the defense sector!",
+      practice: "financial", school: "CMC", year: "",
+      role: "",
+      bio: "Rohan Bedekar is a McKenna Scholar at CMC and a financial analyst at CADA. He is an analyst at the CMC Student Investment Fund, a research analyst intern at 1752vc, and president of the Sunnyvale Youth Public Policy Institute. He works on CADA's finance team."
+    },
+    {
+      name: "Roland Chu",
+      linkedin: "https://www.linkedin.com/in/roland-chu/",
+      photo: "assets/people/roland-chu.jpg",
+      practice: "policy", school: "CMC", year: "'30",
+      role: "",
+      bio: "Roland Chu studies International Relations at CMC ('30) and is a policy analyst at CADA. He has interned in the New York State Senate, where he drafted aircraft noise legislation and worked on a $1.1B MTA revenue proposal. Originally from Singapore, he brings a cross-Pacific perspective to CADA's policy work."
+    },
+    {
+      name: "Jack Horan",
+      linkedin: "https://www.linkedin.com/in/jackhoran-/",
+      photo: "assets/people/jack-horan.jpg",
+      practice: "policy", school: "CMC", year: "",
+      role: "",
+      bio: "Jack studies International Relations and Economics at CMC and is a U.S. Army ROTC cadet. This past summer he joined a humanitarian aid convoy into Ukraine, which got him interested in the defense technology shaping modern conflict and the companies building it. He plans to commission as an Army officer after graduation, and at CADA he brings geopolitical and regulatory knowledge, along with a future soldier's view of the military as a customer."
     }
   ],
 

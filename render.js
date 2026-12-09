@@ -43,6 +43,7 @@ function esc(s) {
 // Renders text, but wraps any [TO CONFIRM] marker in a visible chip so the
 // gaps are obvious on the page instead of reading as finished copy.
 function txt(s) {
+  if (s == null || s === '') return '';
   return esc(s).replace(/\[TO CONFIRM\]/g, '<span class="todo">TO CONFIRM</span>');
 }
 
@@ -257,7 +258,7 @@ function openMember(i, trigger) {
       <h3>${esc(m.name)}</h3>
       <p class="modal-meta">${esc(m.school)} ${esc(m.year)}</p>
       ${m.linkedin ? `<p class="modal-link"><a href="${esc(m.linkedin)}" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>` : ''}
-      <blockquote class="modal-why">${txt(m.why)}</blockquote>
+      ${m.why ? `<blockquote class="modal-why">${txt(m.why)}</blockquote>` : ''}
       <p class="modal-bio">${txt(m.bio)}</p>
     </div>`;
 
