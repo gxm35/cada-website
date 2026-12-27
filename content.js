@@ -1,337 +1,245 @@
-/* ============================================================================
-   CADA WEBSITE - CONTENT FILE
-   ----------------------------------------------------------------------------
-   THIS IS THE ONLY FILE YOU NEED TO EDIT TO CHANGE WORDS ON THE SITE.
-   Do not touch index.html, styles.css, or render.js unless you are changing
-   the layout or the design.
-
-   Rules:
-   1. Text goes inside "quotes". Keep the quotes.
-   2. Every line inside a { } block ends with a comma, except the last one.
-   3. "[TO CONFIRM]" means nobody has supplied this fact yet. It renders
-      visibly on the page on purpose, so the gap is obvious rather than hidden.
-      Replace the whole string, quotes included, once you have the real answer.
-   4. If you break something, the page will go blank. Undo your last edit.
-   ========================================================================== */
+/* CADA website copy. This is the only file you need to edit to change words.
+   Keep text inside "quotes" and end each line inside { } with a comma.
+   Netlify rebuilds the site every time this file changes on GitHub. */
 
 const CONTENT = {
-
-  /* --------------------------------------------------------------------------
-     THE ORGANIZATION
-     ------------------------------------------------------------------------ */
   org: {
     name: "Claremont Aerospace & Defense Association",
-    short: "CADA",
-    colleges: "Claremont McKenna College · Harvey Mudd College",
-
-    // The single most important line on the site. Right now the resume, the
-    // LinkedIn profiles, and the member bios all describe CADA differently.
-    // One agreed sentence that every member uses is worth more than any page here.
-    // DRAFT. This is the one sentence every member should be using in the same
-    // words. Agree it as a group and replace this.
-    canonical: "CADA is a student consulting group of Claremont McKenna College and Harvey Mudd College that gives aerospace and defense companies engineering, financial, and policy analysis from a single team.",
-
-    // Shown under the wordmark on the cover. Keep it to one short line.
-    heroLine: "Engineering, capital, and policy judgment for companies building in aerospace and defense.",
-    // Said on the first screen on purpose. The argument for CADA is unused
-    // capacity, not seniority, and that argument only works if the reader
-    // knows who we are before they reach the team page.
-    heroSub: "A student consulting group of Claremont McKenna College and Harvey Mudd College.",
-
-    founded: "2025",   // DRAFT, inferred: the earliest dated project file is a
-                       // December 2025 memo, and the founder started at CMC that autumn.
-    memberCount: "11",
-    contactEmail: "claremontaerospacedefense@gmail.com",
-    domain: "claremontaerospacedefense.com",
-
-    // Shown in the footer on every page. CADA is a student group, and policy
-    // and export control questions carry real legal exposure for a client who
-    // acts on an answer. Saying so plainly protects both sides and costs the
-    // site nothing.
-    disclaimer: "CADA is a student organization. Our work is research and analysis, not legal, financial, or export control advice. Clients should take regulated questions to qualified counsel."
+    email: "claremontaerospacedefense@gmail.com",
+    disclaimer: "CADA is a student organization. Our work is research and analysis; it is not legal, financial, or export control advice."
   },
 
-  /* --------------------------------------------------------------------------
-     THE THREE PRACTICES
-     This is the site's whole argument: three questions a defense company has
-     to answer, and one group that answers all three.
-     ------------------------------------------------------------------------ */
+  hero: {
+    line: "A student-run, revenue-generating consulting group at Claremont McKenna College and Harvey Mudd College"
+  },
+
+  about: {
+    heading: "What we do",
+    body: "CADA is student-run and revenue-generating. We give aerospace and defense companies engineering, financial, and policy analysis from a single team, on questions their own staff haven't had time to get to."
+  },
+
   practices: [
     {
-      key: "technical",
-      label: "Technical",
-      question: "Engineering feasibility",
-      lead: "Harvey Mudd engineers who have flown the hardware, not just read about it.",
-      services: [
-        "Engineering feasibility and technical diligence",
-        "Avionics, flight systems, and payload analysis",
-        "Flight and sensor data analysis",
-        "Process, tooling, and automation assessment"
-      ]
+      name: "Engineering", logo: "assets/harvey-mudd.svg", logoAlt: "Harvey Mudd College",
+      about: "Harvey Mudd engineers who have built and flown rockets and drones. They look at whether an idea will work and what it would take to build.",
+      services: ["Engineering feasibility and technical diligence", "Avionics, flight systems, and payload analysis", "Flight and sensor data analysis", "Process, tooling, and automation assessment"]
     },
     {
-      key: "financial",
-      label: "Finance",
-      question: "Funding and federal contracts",
-      lead: "Capital strategy joined to federal contract pipeline analysis, run on primary data.",
-      services: [
-        "Capital strategy and unit economics",
-        "Federal contract pipeline analysis across USAspending and FPDS",
-        "Market sizing and competitive positioning",
-        "ROI and cost models for buyer-facing cases"
-      ]
+      name: "Finance",
+      about: "Analysts who size markets, build cost and return models, and use federal contract data to find where the government is spending.",
+      services: ["Capital strategy and unit economics", "Federal contract analysis using USAspending and FPDS", "Market sizing and competitive positioning", "ROI and cost models"]
     },
     {
-      key: "policy",
-      label: "Policy",
-      question: "Government procurement",
-      lead: "How the customer actually buys, from doctrine through procurement.",
-      services: [
-        "Procurement environment and buyer mapping",
-        "Regulatory and compliance landscape",
-        "Export control landscape, and when a question needs counsel",
-        "Defense customer doctrine and requirements"
-      ]
+      name: "Policy",
+      about: "Analysts who research how government customers buy, which programs fund new technology, and what rules apply to a product.",
+      services: ["Procurement environment and buyer mapping", "Regulatory and compliance landscape", "Export control landscape, and when a question needs counsel", "Defense customer doctrine and requirements"]
     }
   ],
 
-  /* --------------------------------------------------------------------------
-     PROOF
-     These figures come from CADA's own analytical output, not from member
-     resumes. Keep it that way: a proof strip that quietly borrows individual
-     credentials and presents them as organizational results is the fastest way
-     to lose a technical reader.
-     ------------------------------------------------------------------------ */
-  clientRow: {
-    caption: "Companies we have worked with"
+  /* CLIENTS
+     This file is public: anyone can open it in a browser. Don't add a client,
+     even in a comment, until they have agreed in writing to be named. */
+  clientsHeading: "Our clients",
+  clients: [
+    {
+      name: "IMPACT Drones", term: "Spring 2027",
+      logo: "assets/clients/impact-drones.png",
+      about: "Drone company offering air defense as a service. Backed by Y Combinator.",
+      work: "Project begins January 2027."
+    },
+    {
+      name: "Armtec Defense Technologies", term: "Fall 2026",
+      logo: "assets/clients/armtec.png",
+      about: "Defense manufacturer in Coachella, California.",
+      work: "Product strategy, with supporting engineering and financial analysis."
+    },
+    {
+      name: "Seeing Systems", term: "Spring 2026",
+      logo: "assets/clients/seeing-systems.png",
+      about: "UK autonomous drone company. Backed by Y Combinator.",
+      work: "Policy research on government funding pathways."
+    },
+    {
+      name: "Flyability", term: "Fall 2025",
+      logo: "assets/clients/flyability.png",
+      about: "Swiss maker of drones for indoor inspection.",
+      work: "Finance, policy, and technical assessments of new uses for its drones."
+    }
+  ],
+
+  cta: {
+    heading: "Work with us",
+    body: "Tell us what you're trying to work out. The first call is about the problem and whether we can help.",
+    button: "Contact us"
   },
 
-  proof: {
-    caption: "Modeled in a recent engagement",
-    stats: [
-      { value: "$635K", label: "Modeled cost reduction per survey" },
-      { value: "90%+", label: "Survey labour hours removed" },
-      { value: "7", label: "Use cases scoped and specified" },
-      { value: "3", label: "Practices on one account" }
+  process: {
+    heading: "How an engagement works",
+    steps: [
+      {
+        name: "Scope",
+        text: "A short call to find the actual gap and agree on the question. Most projects run about twelve weeks; some run over winter break."
+      },
+      {
+        name: "Team",
+        text: "Three to five analysts, drawn from whichever practices the problem needs."
+      },
+      {
+        name: "Weekly work",
+        text: "The whole team meets every week. Work is then divided between engineering, finance, and policy, depending on how far along the project is. Clients get a check-in every two weeks."
+      },
+      {
+        name: "Deliverable",
+        text: "A written analysis, the model or data behind it, and a presentation."
+      }
     ]
   },
 
-  /* --------------------------------------------------------------------------
-     ENGAGEMENTS
-     ----------------------------------------------------------------------------
-     Each engagement has a "disclosure" setting. This is the whole point of the
-     structure: you change one word and the page changes what it reveals.
-
-       "named"       shows the client's real name
-       "anonymized"  shows the "sector" line instead of the name
-       "withheld"    the engagement does not appear on the site at all
-
-     LOGOS. Each engagement can carry a logo, which appears above the client
-     name on the Engagements page:
-
-       logo: "assets/clients/flyability.png",
-
-     Put the file in assets/clients/. All three current clients supplied their
-     logo and confirmed permission to use it on 2026-09-07. A logo is a
-     trademark and using one implies endorsement, so never add one that has not
-     been cleared the same way.
-
-     Every file is composited onto the same 200 by 58 canvas at 3x, sized by
-     optical area rather than by height, so a square mark and a wide wordmark
-     carry the same visual weight. If you add one, run the same treatment or it
-     will sit heavier or lighter than the rest.
-
-     Move an engagement from "withheld" to "anonymized" once CADA agrees the
-     work may be described. Move it to "named" only when the client has given
-     written permission. Do not skip that step.
-     ------------------------------------------------------------------------ */
-  engagements: [
-    {
-      // Permission to name granted by Krish, 2026-09-07.
-      disclosure: "named",
-      client: "Flyability",
-      logo: "assets/clients/flyability.png",
-      sector: "A European manufacturer of collision-tolerant inspection drones",
-      period: "2025 - 2026",
-      summary: ""
-    },
-    {
-      // DRAFT. Same caveat: the company description is from public sources, the
-      // description of CADA's work is invented and must be replaced.
-      disclosure: "named",
-      client: "Seeing Systems",
-      logo: "assets/clients/seeing-systems.png",
-      sector: "A Y Combinator company building low-cost autonomous strike drones",
-      period: "2026",
-      note: "Y Combinator W26",
-      summary: ""
-    }
-  ],
-
-  /* --------------------------------------------------------------------------
-     HOW AN ENGAGEMENT WORKS
-     ------------------------------------------------------------------------ */
-  engagementModel: [
-    { step: "Scope", detail: "A short call to find the actual gap. We ask what is off limits from the start, including anything export controlled or classified, before proposing anything." },
-    // DRAFT. Nothing on record describes how CADA actually staffs an account.
-    { step: "Team", detail: "Three to five analysts, drawn from whichever practices the problem needs and led by a practice lead. A hardware question pulls the Harvey Mudd engineers, a capital or contract question pulls the finance practice, and most engagements draw on at least two." },
-    { step: "Cadence", detail: "Engagements run on the academic semester, roughly twelve weeks, with a standing check-in every two weeks and a working session at the midpoint. Longer relationships continue across semesters as a new scope rather than an open retainer." },
-    { step: "Deliverable", detail: "A written analysis with the model or dataset underneath it, and a presentation to whoever has to act on it. Interim material goes over as it is produced rather than being held back to the end." }
-  ],
-
-  /* --------------------------------------------------------------------------
-     WHAT CADA IS NOT
-     Saying this plainly is a trust signal with an engineering-led client. It
-     also prevents the conversation that wastes everyone's time.
-     ------------------------------------------------------------------------ */
-  boundaries: {
-    lead: "The work your team never gets to.",
-    body: "Your engineers are booked on production-critical work, and the useful but not urgent items never reach the top of the list: a legacy process audit, a speculative idea nobody can justify senior hours on, a landscape scan, a question the team stopped seeing years ago. That is what we take. We are not trying to out-engineer anyone, and we do not take on classified work, controlled technical data, or anything inside an export control boundary."
-  },
-
-  /* --------------------------------------------------------------------------
-     MEMBERS
-     "practice" must be one of: technical, financial, policy
-     ------------------------------------------------------------------------ */
+  /* TEAM
+     team must be "Engineering", "Finance" or "Policy".
+     Photos are square JPEGs in assets/people/. Leave photo out to show initials.
+     "why" and "bio" appear when a visitor clicks the person. */
   members: [
     {
-      name: "Shelby Tang",
-      linkedin: "https://www.linkedin.com/in/shelbytang-",
-      photo: "assets/people/shelby-tang.jpg",
-      why: "I joined CADA to work directly to strengthen national security.", practice: "financial", school: "CMC", year: "'29",
-      role: "Founder",
-      bio: "Shelby studies Economics and Data Science at CMC and founded CADA. She spent summer 2026 with the U.S. Commercial Service in Taipei on market intelligence and trade promotion, works in federal business development at Albacore, and has done financial research at the CMC Financial Economics Institute. She leads CADA's financial research and built its analyst training program across USAspending, FPDS, SEC EDGAR, and other federal data sources."
-    },
-    {
-      name: "Spencer Michaelson",
-      linkedin: "https://www.linkedin.com/in/spencer-michaelson-engineering",
+      name: "Spencer Michaelson", team: "Engineering", school: "Harvey Mudd '28", title: "Chief Technical Analyst",
       photo: "assets/people/spencer-michaelson.jpg",
-      why: "I had a strong interest in the aerospace and defense industries for nearly 15 years, and I saw CADA as a way to work on engineering problems across a variety of companies.", practice: "technical", school: "HMC", year: "'28",
-      role: "Chief Technical Analyst",
-      bio: "Spencer studies Engineering at Harvey Mudd and serves as CADA's Chief Technical Analyst. He is Chief Engineer of the Mudd Amateur Rocketry Club and President of the Mudd Automotive Club Hybrids. Through internships at Lean Technology Corporation he built flight data analysis and project management tools for large infrastructure efforts, including a $1.6B electrification project at San Francisco International Airport, and cut FAA documentation workflows by up to 5x. At Harvey Mudd's Drone Lab he developed drone guidance and flight analysis systems for radio telescope beam mapping across 40+ flight tests, and he has followed aerospace and defense for nearly 15 years."
+      linkedin: "https://www.linkedin.com/in/spencer-michaelson-engineering",
+      why: "I had a strong interest in the aerospace and defense industries for nearly 15 years, and I saw CADA as a way to work on engineering problems across a variety of companies.",
+      bio: "Spencer studies Engineering at Harvey Mudd and serves as CADA's Chief Technical Analyst. He is an incoming systems engineering intern at Northrop Grumman in Redondo Beach. He is Chief Engineer of the Mudd Amateur Rocketry Club and President of the Mudd Automotive Club Hybrids. Through internships at Lean Technology Corporation he built flight data analysis and project management tools for large infrastructure efforts, including a $1.6B electrification project at San Francisco International Airport, and cut FAA documentation workflows by up to 5x. At Harvey Mudd's Drone Lab he developed drone guidance and flight analysis systems for radio telescope beam mapping across 40+ flight tests, and he has followed aerospace and defense for nearly 15 years."
     },
     {
-      name: "Ava Cheng",
-      linkedin: "https://www.linkedin.com/in/ava-cheng-52644b2a9",
+      name: "Ava Cheng", team: "Engineering", school: "Harvey Mudd '29",
       photo: "assets/people/ava-cheng.jpg",
-      why: "I joined CADA to explore and expand my passion for avionics in further detail.", practice: "technical", school: "HMC", year: "'29",
-      role: "",
-      bio: "Ava is a Computer Science and Mathematics joint major at Harvey Mudd and a member of the Mudd Amateur Rocketry Club, where she worked on the avionics bay for Apollyon 1, the rocket that took first place at the 2026 FAR Unlimited competition with an 11,432-foot flight carrying live and recorded video. She returns this year as Associate Lead of Avionics and Recovery. She has also placed at multiple hackathons, including second in the Y Combinator track at Caltech's Hacktech and runner-up at the Google DeepMind Hackathon at UCLA, and brings that mix of embedded systems and rapid software prototyping to CADA's technical work."
+      linkedin: "https://www.linkedin.com/in/ava-cheng-52644b2a9",
+      why: "I joined CADA to explore and expand my passion for avionics in further detail.",
+      bio: "Ava is a Computer Science and Mathematics joint major at Harvey Mudd and a member of the Mudd Amateur Rocketry Club, where she worked on the avionics bay for Apollyon 1, the rocket that took first place at the 2026 FAR Unlimited competition with an 11,432-foot flight carrying live and recorded video. She returns this year as Associate Lead of Avionics and Recovery. She has also placed at multiple hackathons, including second in the Y Combinator track at Caltech's Hacktech and runner-up at the Google DeepMind Hackathon at UCLA, and in summer 2027 she will be a software engineering intern at MiniMed. She brings that mix of embedded systems and rapid software prototyping to CADA's technical work."
     },
     {
-      name: "Charlotte Wong",
-      linkedin: "https://www.linkedin.com/in/charlottehailewong",
+      name: "Charlotte Wong", team: "Engineering", school: "Harvey Mudd '29",
       photo: "assets/people/charlotte-wong.jpg",
-      why: "I joined CADA to explore my passion for space and defense.", practice: "technical", school: "HMC", year: "'29",
-      role: "",
-      bio: "Charlotte studies Engineering at Harvey Mudd and is a Structures Lead at the Mudd Amateur Rocketry Club. Before Mudd, she was one of 16 students selected from 400 applicants to work alongside Stanford PhD researchers in a spectroscopy lab. She has since built projects at the MIT Energy and Climate Hackathon and placed second in the Y Combinator track at Caltech's Hacktech, and she brings that combination of lab discipline and fast prototyping to CADA's space and defense work."
+      linkedin: "https://www.linkedin.com/in/charlottehailewong",
+      why: "I joined CADA to explore my passion for space and defense.",
+      bio: "Charlotte studies Engineering at Harvey Mudd and is a Structures Lead at the Mudd Amateur Rocketry Club. She will intern at Picogrid in El Segundo in summer 2027. Before Mudd, she was one of 16 students selected from 400 applicants to work alongside Stanford PhD researchers in a spectroscopy lab. She is an undergraduate researcher at Harvey Mudd and spent summer 2026 as a research intern in a chemistry lab at San Francisco State University. She has since built projects at the MIT Energy and Climate Hackathon and placed second in the Y Combinator track at Caltech's Hacktech, and she brings that combination of lab discipline and fast prototyping to CADA's space and defense work."
     },
     {
-      name: "Krish Malhotra",
-      linkedin: "https://www.linkedin.com/in/krish-malhotra",
+      name: "Shelby Tang", team: "Finance", school: "Claremont McKenna '29", title: "Co-founder",
+      photo: "assets/people/shelby-tang.jpg",
+      linkedin: "https://www.linkedin.com/in/shelbytang-",
+      why: "I joined CADA to work directly to strengthen national security.",
+      bio: "Shelby studies Economics at CMC, where she is on the BA/MA track in finance. She will be a business analyst intern at Capital One in summer 2027. She spent summer 2026 with the U.S. Commercial Service in Taipei on market intelligence and trade promotion, worked in federal business development at Albacore, and has done financial research at the CMC Financial Economics Institute. She built CADA's analyst training program across USAspending, FPDS, SEC EDGAR, and other federal data sources."
+    },
+    {
+      name: "Krish Malhotra", team: "Finance", school: "Claremont McKenna '28", title: "Head of Finance",
       photo: "assets/people/krish-malhotra.jpg",
-      why: "I joined CADA because it puts students directly alongside the founders building the next generation of America's leading defense technology sector.", practice: "financial", school: "CMC", year: "'28",
-      role: "",
+      linkedin: "https://www.linkedin.com/in/krish-malhotra",
+      why: "I joined CADA because it puts students directly alongside the founders building the next generation of America's leading defense technology sector.",
       bio: "Krish studies Economics with a sequence in Financial Economics at CMC and is a Senior Financial Analyst at the CMC Student Investment Fund covering the Materials and Industrials sectors. He has interned in restructuring at Alvarez & Marsal and in investment research at E&A Capital, focused on industrials. He brings that operational and sector-specific analytical experience to CADA's work with clients on capital strategy and contract pipeline."
     },
     {
-      name: "Lalita Poolvoralaks",
-      linkedin: "https://www.linkedin.com/in/lalita-poolvoralaks-104139260",
+      name: "Lalita Poolvoralaks", team: "Finance", school: "Claremont McKenna '27",
       photo: "assets/people/lalita-poolvoralaks.jpg",
-      why: "I wanted to get experience conducting financial analyses for startups.", practice: "financial", school: "CMC", year: "'27",
-      role: "",
-      bio: "Lalita studies Economics and Data Science at CMC. She completed the RLCIE Venture Capital Program as a first-year, where her team became the first group of first-years to win the March Capital Pitch Competition. She is active in the Claremont Financial Literacy Club, 5C Venture Capital Club, and Sagehen Capital Management, and she applies that early-stage finance background to CADA's client analyses."
+      linkedin: "https://www.linkedin.com/in/lalita-poolvoralaks-104139260",
+      why: "I wanted to get experience conducting financial analyses for startups.",
+      bio: "Lalita studies Economics and Data Science at CMC. She completed the RLCIE Venture Capital Program as a first-year, where her team became the first group of first-years to win the March Capital Pitch Competition. She has interned at Accenture as a business analyst, at the drone startup Sokil, and at SeaX Ventures in Bangkok. She is active in the Claremont Financial Literacy Club, 5C Venture Capital Club, and Sagehen Capital Management, and she applies that early-stage finance background to CADA's client analyses."
     },
     {
-      name: "Shayan Abbasi",
-      linkedin: "https://www.linkedin.com/in/shayan-abbasi-492b6a26a",
+      name: "Shayan Abbasi", team: "Finance", school: "Claremont McKenna '29",
       photo: "assets/people/shayan-abbasi.jpg",
-      why: "I am passionate about CADA because it combines my interests in economics and government policy, and lets me help aerospace and defense companies navigate financial and regulatory challenges.", practice: "financial", school: "CMC", year: "'29",
-      role: "",
-      bio: "Shayan studies Economics and Government at CMC and is a Berger Scholar. He is a member of Sagehen Capital Management and on student staff at the Rose Institute of State and Local Government, and his interest in policy comes from working in the district offices of Congresswoman Michelle Steel and California Assemblyman Tri Ta. He works at the intersection of finance and regulation, helping aerospace and defense companies navigate financial and compliance challenges."
+      linkedin: "https://www.linkedin.com/in/shayan-abbasi-492b6a26a",
+      why: "I am passionate about CADA because it combines my interests in economics and government policy, and lets me help aerospace and defense companies navigate financial and regulatory challenges.",
+      bio: "Shayan studies Philosophy, Politics, and Economics at CMC and is a Berger Scholar. He is a member of Sagehen Capital Management and on student staff at the Rose Institute of State and Local Government. In summer 2026 he was a legislative intern for Rep. Jay Obernolte in the U.S. House of Representatives, and his interest in policy comes from working in the district offices of Congresswoman Michelle Steel and California Assemblyman Tri Ta. He works at the intersection of finance and regulation, helping aerospace and defense companies navigate financial and compliance challenges."
     },
     {
-      name: "Andrew Nelson",
-      linkedin: "https://www.linkedin.com/in/andrew-nelson-360254375",
-      photo: "assets/people/andrew-nelson.jpg",
-      why: "I wanted a chance to contribute to real defense companies.", practice: "policy", school: "CMC", year: "'29",
-      role: "",
-      bio: "Andrew studies International Relations at CMC and is a cadet in U.S. Army ROTC. He brings a working understanding of how the military operates as a customer, from doctrine to procurement, and supports CADA clients on the policy side by mapping the regulatory and geopolitical context defense companies need to navigate."
-    },
-    {
-      name: "Rohan Bedekar",
-      linkedin: "https://www.linkedin.com/in/rohan-bedekar-profile/",
+      name: "Rohan Bedekar", team: "Finance", school: "Claremont McKenna '30",
       photo: "assets/people/rohan-bedekar.jpg",
+      linkedin: "https://www.linkedin.com/in/rohan-bedekar-profile/",
       why: "I joined CADA because I wanted to interact with intelligent founders who had our country's best interests at the forefront of their mission. I also wanted to learn how policy, finance, and engineering intersect in the defense sector!",
-      practice: "financial", school: "CMC", year: "",
-      role: "",
       bio: "Rohan Bedekar is a McKenna Scholar at CMC and a financial analyst at CADA. He is an analyst at the CMC Student Investment Fund, a research analyst intern at 1752vc, and president of the Sunnyvale Youth Public Policy Institute. He works on CADA's finance team."
     },
     {
-      name: "Roland Chu",
-      linkedin: "https://www.linkedin.com/in/roland-chu/",
+      name: "Nathaniel Diamond", team: "Finance", school: "Claremont McKenna '30",
+      photo: "assets/people/nathaniel-diamond.jpg",
+      linkedin: "https://www.linkedin.com/in/nathanieljdiamond/",
+      bio: "Economics and accounting. Analyst at the CMC Student Investment Fund, covering materials and industrials."
+    },
+    {
+      name: "Andrew Nelson", team: "Policy", school: "Claremont McKenna '29", title: "Co-founder, Head of Policy", note: "Army ROTC, CMC",
+      photo: "assets/people/andrew-nelson.jpg",
+      linkedin: "https://www.linkedin.com/in/andrewnelsoncmc",
+      why: "I wanted a chance to contribute to real defense companies.",
+      bio: "Andrew studies International Relations and Economics at CMC and is a cadet in U.S. Army ROTC. He brings a working understanding of how the military operates as a customer, from doctrine to procurement, and supports CADA clients on the policy side by mapping the regulatory and geopolitical context defense companies need to navigate."
+    },
+    {
+      name: "Jack Horan", team: "Policy", school: "Claremont McKenna '30", note: "Army ROTC, CMC",
+      photo: "assets/people/jack-horan.jpg",
+      linkedin: "https://www.linkedin.com/in/jackhoran-/",
+      bio: "Jack studies International Relations and Economics at CMC and is a U.S. Army ROTC cadet. This past summer he joined a humanitarian aid convoy into Ukraine, which got him interested in the defense technology shaping modern conflict and the companies building it. He plans to commission as an Army officer after graduation, and at CADA he brings geopolitical and regulatory knowledge, along with a future soldier's view of the military as a customer."
+    },
+    {
+      name: "Roland Chu", team: "Policy", school: "Claremont McKenna '30",
       photo: "assets/people/roland-chu.jpg",
-      practice: "policy", school: "CMC", year: "'30",
-      role: "",
+      linkedin: "https://www.linkedin.com/in/roland-chu/",
       bio: "Roland Chu studies International Relations at CMC ('30) and is a policy analyst at CADA. He has interned in the New York State Senate, where he drafted aircraft noise legislation and worked on a $1.1B MTA revenue proposal. Originally from Singapore, he brings a cross-Pacific perspective to CADA's policy work."
     },
     {
-      name: "Jack Horan",
-      linkedin: "https://www.linkedin.com/in/jackhoran-/",
-      photo: "assets/people/jack-horan.jpg",
-      practice: "policy", school: "CMC", year: "",
-      role: "",
-      bio: "Jack studies International Relations and Economics at CMC and is a U.S. Army ROTC cadet. This past summer he joined a humanitarian aid convoy into Ukraine, which got him interested in the defense technology shaping modern conflict and the companies building it. He plans to commission as an Army officer after graduation, and at CADA he brings geopolitical and regulatory knowledge, along with a future soldier's view of the military as a customer."
+      name: "Lucas Benardete", team: "Policy", school: "Claremont McKenna '30", note: "Army ROTC, CMC",
+      photo: "assets/people/lucas-benardete.jpg"
     }
   ],
 
-  /* --------------------------------------------------------------------------
-     CLOSING CALL TO ACTION, home page
-     ------------------------------------------------------------------------ */
-  cta: {
-    heading: "Bring us the work you have been putting off.",
-    body: "Scoping costs you one call. We will tell you plainly whether it is something we can help with.",
-    button: "Start a conversation"
-  },
-
-  /* --------------------------------------------------------------------------
-     CONTACT
-     ----------------------------------------------------------------------------
-     The form posts to Web3Forms and the message lands in the CADA inbox. The
-     visitor never leaves the page and never needs a mail app.
-
-     The access key lives at the top of render.js, not here, because it belongs
-     to the sending mechanism rather than to the copy. The destination inbox is
-     whichever address that key was registered to; it is not set by this file.
-     ------------------------------------------------------------------------ */
-  contact: {
-    heading: "Tell us what you are trying to work out.",
-    lede: "Send the problem rather than a job description. The first call is a scoping conversation: we ask what is off limits from the start, including anything export controlled or classified, before proposing any work.",
-    fields: {
-      name: "Your name",
-      org: "Company or organization",
-      email: "Email",
-      message: "What you are trying to work out"
-    },
-    success: {
-      heading: "Message sent.",
-      body: "Thank you. Someone from CADA will read this and reply to the address you gave."
-    },
-    errorText: "Something went wrong sending that. Your message is still in the form below, so nothing is lost. Try again, or write to us directly at"
-  },
-
-  /* --------------------------------------------------------------------------
-     RECRUITING
-     ------------------------------------------------------------------------ */
-  recruitment: {
-    lead: "CADA recruits from Claremont McKenna and Harvey Mudd across all three practices.",
-    timeline: "To be determined.",
-    eligibility: "Open to every class year at Claremont McKenna and Harvey Mudd. No prior defense background is expected. What matters is that you can pick up an unfamiliar technical or regulatory subject quickly and write about it clearly.",
-    process: "A short written application, then a conversation with two members about something you have built or analysed, then a final round working through a live problem of the kind CADA actually takes on.",
-    looking: [
-      "Engineers who have built and flown something",
-      "Analysts comfortable in primary source data rather than summaries",
-      "Anyone who can read a procurement regulation without flinching"
+  /* WHERE ANALYSTS GO
+     Logo tiles on the home page, in this order. "logo" is a square image in
+     assets/employers/. */
+  placements: {
+    heading: "Where our analysts go",
+    employers: [
+      { name: "Northrop Grumman", logo: "assets/employers/northrop-grumman.jpg" },
+      { name: "Picogrid", logo: "assets/employers/picogrid.jpg" },
+      { name: "MiniMed", logo: "assets/employers/minimed.jpg" },
+      { name: "Lean Technology", logo: "assets/employers/lean-technology.jpg" },
+      { name: "Albacore", logo: "assets/employers/albacore.jpg" },
+      { name: "Sokil", logo: "assets/employers/sokil.jpg" },
+      { name: "U.S. House of Representatives", logo: "assets/employers/us-house.jpg" },
+      { name: "U.S. Department of Commerce", logo: "assets/employers/commerce.jpg" },
+      { name: "Capital One", logo: "assets/employers/capital-one.jpg" },
+      { name: "Accenture", logo: "assets/employers/accenture.jpg" },
+      { name: "Alvarez & Marsal", logo: "assets/employers/alvarez-marsal.jpg" },
+      { name: "U.S. Army ROTC", logo: "assets/employers/army-rotc.jpg" },
+      { name: "New York State Senate", logo: "assets/employers/ny-senate.jpg" },
+      { name: "SeaX Ventures", logo: "assets/employers/seax-ventures.jpg" },
+      { name: "1752vc", logo: "assets/employers/1752vc.jpg" }
     ]
+  },
+
+  join: {
+    heading: "Join CADA",
+    status: "Our fall 2026 round has closed. We are still adding Harvey Mudd engineers for spring 2027.",
+    button: "Get in touch",
+    details: [
+      {
+        name: "Who can apply",
+        text: "Finance and policy are open to students at all five Claremont Colleges. Engineering is open to Harvey Mudd students. Every class year is welcome, and you don't need a defense background."
+      },
+      {
+        name: "Application",
+        text: "A resume and two short questions: why you're interested in CADA and in aerospace and defense, and which team you'd like to join."
+      },
+      {
+        name: "Interview",
+        text: "Two rounds."
+      },
+      {
+        name: "Commitment",
+        text: "One all-team meeting a week. After that, each division splits up its own work, depending on how far along the project is."
+      }
+    ]
+  },
+
+  contact: {
+    heading: "Contact",
+    body: "Tell us what you're working on, or email us at",
+    warning: "Please don't send anything classified, export controlled, or confidential through this form.",
+    success: "Thanks, we got your message. Someone from the team will reply by email.",
+    error: "That didn't send. Your message is still here; try again, or email us at"
   }
 };
