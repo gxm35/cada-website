@@ -54,6 +54,11 @@ const CONTENT = {
       work: "Product strategy, with supporting engineering and financial analysis."
     },
     {
+      name: "Hedgehawk Industries", term: "Fall 2026",
+      logo: "assets/clients/hedgehawk.png",
+      about: "Defense startup building infantry technology."
+    },
+    {
       name: "Seeing Systems", term: "Spring 2026",
       logo: "assets/clients/seeing-systems.png",
       about: "UK autonomous drone company. Backed by Y Combinator.",
@@ -204,7 +209,7 @@ const CONTENT = {
       { name: "Capital One", logo: "assets/employers/capital-one.jpg" },
       { name: "Accenture", logo: "assets/employers/accenture.jpg" },
       { name: "Alvarez & Marsal", logo: "assets/employers/alvarez-marsal.jpg" },
-      { name: "U.S. Army ROTC", logo: "assets/employers/army-rotc.jpg" },
+      { name: "U.S. Army", logo: "assets/employers/us-army.jpg" },
       { name: "New York State Senate", logo: "assets/employers/ny-senate.jpg" },
       { name: "SeaX Ventures", logo: "assets/employers/seax-ventures.jpg" },
       { name: "1752vc", logo: "assets/employers/1752vc.jpg" }
