@@ -5,8 +5,9 @@ A static site. Netlify rebuilds it on every push, so editing `content.js` on Git
 ## Common edits (all in content.js)
 
 - **Add a member:** copy a block in `members`. Add a square JPEG to `assets/people/` and set `photo`; without one the page shows initials.
-- **Add a client:** copy a block in `clients`, only after the client has agreed in writing to be named. Every client needs a `logo`.
-- **Recruiting:** update `status` under `join` when a round opens or closes.
+- **Add a client:** copy a block in `clients`, only after the client has agreed in writing to be named. Every client needs a `logo` and a `url`, the site its logo opens.
+- **Recruiting:** `status` under `join` is written to stay true all year. Change it only if the process changes.
+- **Wording:** avoid "this year", "incoming" and "will be", so the copy doesn't go out of date.
 
 To preview locally, run `node build.js` and open `index.html`.
 

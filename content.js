@@ -1,6 +1,9 @@
 /* CADA website copy. This is the only file you need to edit to change words.
    Keep text inside "quotes" and end each line inside { } with a comma.
-   Netlify rebuilds the site every time this file changes on GitHub. */
+   Netlify rebuilds the site every time this file changes on GitHub.
+
+   To keep the copy from going out of date, avoid "this year", "last summer",
+   "incoming" and "will be". Name the season and year, or leave the time out. */
 
 const CONTENT = {
   org: {
@@ -20,7 +23,7 @@ const CONTENT = {
 
   practices: [
     {
-      name: "Engineering", logo: "assets/harvey-mudd.svg", logoAlt: "Harvey Mudd College",
+      name: "Engineering", logo: "assets/harvey-mudd.svg", logoAlt: "Harvey Mudd College", url: "https://www.hmc.edu/",
       about: "Harvey Mudd engineers who have built and flown rockets and drones. They look at whether an idea will work and what it would take to build.",
       services: ["Engineering feasibility and technical diligence", "Avionics, flight systems, and payload analysis", "Flight and sensor data analysis", "Process, tooling, and automation assessment"]
     },
@@ -42,30 +45,40 @@ const CONTENT = {
   clientsHeading: "Our clients",
   clients: [
     {
+      name: "Unified Mechanics", term: "Spring 2027",
+      url: "https://unifiedmechanics.us/",
+      logo: "assets/clients/unified-mechanics.png",
+      about: "Counter-drone hardware and flight autonomy company in Fort Worth, Texas."
+    },
+    {
       name: "IMPACT Drones", term: "Spring 2027",
+      url: "https://impact-drones.com/",
       logo: "assets/clients/impact-drones.png",
-      about: "Drone company offering air defense as a service. Backed by Y Combinator.",
-      work: "Project begins January 2027."
+      about: "Drone company offering air defense as a service. Backed by Y Combinator."
     },
     {
       name: "Armtec Defense Technologies", term: "Fall 2026",
+      url: "https://www.armtecdefense.com/",
       logo: "assets/clients/armtec.png",
       about: "Defense manufacturer in Coachella, California.",
       work: "Product strategy, with supporting engineering and financial analysis."
     },
     {
       name: "Hedgehawk Industries", term: "Fall 2026",
+      url: "https://hedgehawk.com/",
       logo: "assets/clients/hedgehawk.png",
       about: "Defense startup building infantry technology."
     },
     {
       name: "Seeing Systems", term: "Spring 2026",
+      url: "https://www.seeing-systems.com/",
       logo: "assets/clients/seeing-systems.png",
       about: "UK autonomous drone company. Backed by Y Combinator.",
       work: "Policy research on government funding pathways."
     },
     {
       name: "Flyability", term: "Fall 2025",
+      url: "https://www.flyability.com/",
       logo: "assets/clients/flyability.png",
       about: "Swiss maker of drones for indoor inspection.",
       work: "Finance, policy, and technical assessments of new uses for its drones."
@@ -87,7 +100,7 @@ const CONTENT = {
       },
       {
         name: "Team",
-        text: "Three to five analysts, drawn from whichever practices the problem needs."
+        text: "A group of analysts sized to the project, drawn from whichever practices the problem needs."
       },
       {
         name: "Weekly work",
@@ -110,28 +123,28 @@ const CONTENT = {
       photo: "assets/people/spencer-michaelson.jpg",
       linkedin: "https://www.linkedin.com/in/spencer-michaelson-engineering",
       why: "I had a strong interest in the aerospace and defense industries for nearly 15 years, and I saw CADA as a way to work on engineering problems across a variety of companies.",
-      bio: "Spencer studies Engineering at Harvey Mudd and serves as CADA's Chief Technical Analyst. He is an incoming systems engineering intern at Northrop Grumman in Redondo Beach. He is Chief Engineer of the Mudd Amateur Rocketry Club and President of the Mudd Automotive Club Hybrids. Through internships at Lean Technology Corporation he built flight data analysis and project management tools for large infrastructure efforts, including a $1.6B electrification project at San Francisco International Airport, and cut FAA documentation workflows by up to 5x. At Harvey Mudd's Drone Lab he developed drone guidance and flight analysis systems for radio telescope beam mapping across 40+ flight tests, and he has followed aerospace and defense for nearly 15 years."
+      bio: "Spencer studies Engineering at Harvey Mudd and serves as CADA's Chief Technical Analyst. He accepted a systems engineering internship at Northrop Grumman in Redondo Beach. He is Chief Engineer of the Mudd Amateur Rocketry Club and President of the Mudd Automotive Club Hybrids. Through internships at Lean Technology Corporation he built flight data analysis and project management tools for large infrastructure efforts, including a $1.6B electrification project at San Francisco International Airport, and cut FAA documentation workflows by up to 5x. At Harvey Mudd's Drone Lab he developed drone guidance and flight analysis systems for radio telescope beam mapping across 40+ flight tests."
     },
     {
       name: "Ava Cheng", team: "Engineering", school: "Harvey Mudd '29",
       photo: "assets/people/ava-cheng.jpg",
       linkedin: "https://www.linkedin.com/in/ava-cheng-52644b2a9",
       why: "I joined CADA to explore and expand my passion for avionics in further detail.",
-      bio: "Ava is a Computer Science and Mathematics joint major at Harvey Mudd and a member of the Mudd Amateur Rocketry Club, where she worked on the avionics bay for Apollyon 1, the rocket that took first place at the 2026 FAR Unlimited competition with an 11,432-foot flight carrying live and recorded video. She returns this year as Associate Lead of Avionics and Recovery. She has also placed at multiple hackathons, including second in the Y Combinator track at Caltech's Hacktech and runner-up at the Google DeepMind Hackathon at UCLA, and in summer 2027 she will be a software engineering intern at MiniMed. She brings that mix of embedded systems and rapid software prototyping to CADA's technical work."
+      bio: "Ava is a Computer Science and Mathematics joint major at Harvey Mudd and a member of the Mudd Amateur Rocketry Club, where she worked on the avionics bay for Apollyon 1, the rocket that took first place at the 2026 FAR Unlimited competition with an 11,432-foot flight carrying live and recorded video. She went on to become Associate Lead of Avionics and Recovery. She has also placed at multiple hackathons, including second in the Y Combinator track at Caltech's Hacktech and runner-up at the Google DeepMind Hackathon at UCLA, and she accepted a summer 2027 software engineering internship at MiniMed. She brings that mix of embedded systems and rapid software prototyping to CADA's technical work."
     },
     {
       name: "Charlotte Wong", team: "Engineering", school: "Harvey Mudd '29",
       photo: "assets/people/charlotte-wong.jpg",
       linkedin: "https://www.linkedin.com/in/charlottehailewong",
       why: "I joined CADA to explore my passion for space and defense.",
-      bio: "Charlotte studies Engineering at Harvey Mudd and is a Structures Lead at the Mudd Amateur Rocketry Club. She will intern at Picogrid in El Segundo in summer 2027. Before Mudd, she was one of 16 students selected from 400 applicants to work alongside Stanford PhD researchers in a spectroscopy lab. She is an undergraduate researcher at Harvey Mudd and spent summer 2026 as a research intern in a chemistry lab at San Francisco State University. She has since built projects at the MIT Energy and Climate Hackathon and placed second in the Y Combinator track at Caltech's Hacktech, and she brings that combination of lab discipline and fast prototyping to CADA's space and defense work."
+      bio: "Charlotte studies Engineering at Harvey Mudd and is a Structures Lead at the Mudd Amateur Rocketry Club. She accepted a summer 2027 internship at Picogrid in El Segundo. Before Mudd, she was one of 16 students selected from 400 applicants to work alongside Stanford PhD researchers in a spectroscopy lab. She is an undergraduate researcher at Harvey Mudd and spent summer 2026 as a research intern in a chemistry lab at San Francisco State University. She has since built projects at the MIT Energy and Climate Hackathon and placed second in the Y Combinator track at Caltech's Hacktech, and she brings that combination of lab discipline and fast prototyping to CADA's space and defense work."
     },
     {
       name: "Shelby Tang", team: "Finance", school: "Claremont McKenna '29", title: "Co-founder",
       photo: "assets/people/shelby-tang.jpg",
       linkedin: "https://www.linkedin.com/in/shelbytang-",
       why: "I joined CADA to work directly to strengthen national security.",
-      bio: "Shelby studies Economics at CMC, where she is on the BA/MA track in finance. She will be a business analyst intern at Capital One in summer 2027. She spent summer 2026 with the U.S. Commercial Service in Taipei on market intelligence and trade promotion, worked in federal business development at Albacore, and has done financial research at the CMC Financial Economics Institute. She built CADA's analyst training program across USAspending, FPDS, SEC EDGAR, and other federal data sources."
+      bio: "Shelby studies Economics at CMC, where she is on the BA/MA track in finance. She accepted a summer 2027 business analyst internship at Capital One. She spent summer 2026 with the U.S. Commercial Service in Taipei on market intelligence and trade promotion, worked in federal business development at Albacore, and has done financial research at the CMC Financial Economics Institute. She built CADA's analyst training program across USAspending, FPDS, SEC EDGAR, and other federal data sources."
     },
     {
       name: "Krish Malhotra", team: "Finance", school: "Claremont McKenna '28", title: "Head of Finance",
@@ -178,7 +191,7 @@ const CONTENT = {
       name: "Jack Horan", team: "Policy", school: "Claremont McKenna '30", note: "Army ROTC, CMC",
       photo: "assets/people/jack-horan.jpg",
       linkedin: "https://www.linkedin.com/in/jackhoran-/",
-      bio: "Jack studies International Relations and Economics at CMC and is a U.S. Army ROTC cadet. This past summer he joined a humanitarian aid convoy into Ukraine, which got him interested in the defense technology shaping modern conflict and the companies building it. He plans to commission as an Army officer after graduation, and at CADA he brings geopolitical and regulatory knowledge, along with a future soldier's view of the military as a customer."
+      bio: "Jack studies International Relations and Economics at CMC and is a U.S. Army ROTC cadet. In summer 2026 he joined a humanitarian aid convoy into Ukraine, which got him interested in the defense technology shaping modern conflict and the companies building it. He plans to commission as an Army officer after graduation, and at CADA he brings geopolitical and regulatory knowledge, along with a future soldier's view of the military as a customer."
     },
     {
       name: "Roland Chu", team: "Policy", school: "Claremont McKenna '30",
@@ -194,31 +207,31 @@ const CONTENT = {
 
   /* WHERE ANALYSTS GO
      Logo tiles on the home page, in this order. "logo" is a square image in
-     assets/employers/. */
+     assets/employers/, and "url" is where the logo links. */
   placements: {
     heading: "Where our analysts go",
     employers: [
-      { name: "Northrop Grumman", logo: "assets/employers/northrop-grumman.jpg" },
-      { name: "Picogrid", logo: "assets/employers/picogrid.jpg" },
-      { name: "MiniMed", logo: "assets/employers/minimed.jpg" },
-      { name: "Lean Technology", logo: "assets/employers/lean-technology.jpg" },
-      { name: "Albacore", logo: "assets/employers/albacore.jpg" },
+      { name: "Northrop Grumman", logo: "assets/employers/northrop-grumman.jpg", url: "https://www.northropgrumman.com/" },
+      { name: "Picogrid", logo: "assets/employers/picogrid.jpg", url: "https://www.picogrid.com/" },
+      { name: "MiniMed", logo: "assets/employers/minimed.jpg", url: "https://www.minimed.com/" },
+      { name: "Lean Technology", logo: "assets/employers/lean-technology.jpg", url: "https://www.leancorp.com/" },
+      { name: "Albacore", logo: "assets/employers/albacore.jpg", url: "https://albacore.inc/" },
       { name: "Sokil", logo: "assets/employers/sokil.jpg" },
-      { name: "U.S. House of Representatives", logo: "assets/employers/us-house.jpg" },
-      { name: "U.S. Department of Commerce", logo: "assets/employers/commerce.jpg" },
-      { name: "Capital One", logo: "assets/employers/capital-one.jpg" },
-      { name: "Accenture", logo: "assets/employers/accenture.jpg" },
-      { name: "Alvarez & Marsal", logo: "assets/employers/alvarez-marsal.jpg" },
-      { name: "U.S. Army", logo: "assets/employers/us-army.jpg" },
-      { name: "New York State Senate", logo: "assets/employers/ny-senate.jpg" },
-      { name: "SeaX Ventures", logo: "assets/employers/seax-ventures.jpg" },
-      { name: "1752vc", logo: "assets/employers/1752vc.jpg" }
+      { name: "U.S. House of Representatives", logo: "assets/employers/us-house.jpg", url: "https://www.house.gov/" },
+      { name: "U.S. Department of Commerce", logo: "assets/employers/commerce.jpg", url: "https://www.commerce.gov/" },
+      { name: "Capital One", logo: "assets/employers/capital-one.jpg", url: "https://www.capitalone.com/" },
+      { name: "Accenture", logo: "assets/employers/accenture.jpg", url: "https://www.accenture.com/" },
+      { name: "Alvarez & Marsal", logo: "assets/employers/alvarez-marsal.jpg", url: "https://www.alvarezandmarsal.com/" },
+      { name: "U.S. Army", logo: "assets/employers/us-army.jpg", url: "https://www.army.mil/" },
+      { name: "New York State Senate", logo: "assets/employers/ny-senate.jpg", url: "https://www.nysenate.gov/" },
+      { name: "SeaX Ventures", logo: "assets/employers/seax-ventures.jpg", url: "https://seaxventures.vc/" },
+      { name: "1752vc", logo: "assets/employers/1752vc.jpg", url: "https://www.1752.vc/" }
     ]
   },
 
   join: {
     heading: "Join CADA",
-    status: "Our fall 2026 round has closed. We are still adding Harvey Mudd engineers for spring 2027.",
+    status: "We recruit finance and policy analysts in the fall. Harvey Mudd engineers can reach out at any time.",
     button: "Get in touch",
     details: [
       {

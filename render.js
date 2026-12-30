@@ -14,6 +14,10 @@ function esc(s) {
 }
 const mailLink = () => `<a href="mailto:${esc(C.org.email)}">${esc(C.org.email)}</a>`;
 const initials = (name) => name.split(' ').map((w) => w[0]).join('').slice(0, 2);
+// Wraps a logo in a link to the organization's own site; without a url it stays plain.
+const siteLink = (o, inner) => o.url
+  ? `<a href="${esc(o.url)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(o.logoAlt || o.name)} website (opens in a new tab)">${inner}</a>`
+  : inner;
 const pageHead = (heading, body) => `
     <header class="page-head"><div class="wrap">
       <h1>${esc(heading)}</h1>${body ? `
@@ -57,8 +61,8 @@ function homeHTML() {
       <h2>${esc(C.placements.heading)}</h2>
       <ul class="tiles">
         ${C.placements.employers.map((e) => `
-        <li><img src="${esc(e.logo)}" alt="" width="300" height="300" loading="lazy">
-          <span>${esc(e.name)}</span></li>`).join('')}
+        <li>${siteLink(e, `<img src="${esc(e.logo)}" alt="" width="300" height="300" loading="lazy">
+          <span>${esc(e.name)}</span>`)}</li>`).join('')}
       </ul>
       <p class="credit">Positions held by individual analysts; logos don't imply endorsement.</p>
     </section>
@@ -67,9 +71,8 @@ function homeHTML() {
       <h2>${esc(C.clientsHeading)}</h2>
       <ul class="logos">
         ${C.clients.map((c) => `
-        <li><a href="#engagements">
-          <img src="${esc(c.logo)}" alt="" width="300" height="300" loading="lazy">
-          <span>${esc(c.name)}</span></a></li>`).join('')}
+        <li>${siteLink(c, `<img src="${esc(c.logo)}" alt="" width="300" height="300" loading="lazy">
+          <span>${esc(c.name)}</span>`)}</li>`).join('')}
       </ul>
     </section>
 
@@ -107,7 +110,7 @@ function engagementsHTML() {
       <ul class="engagements">
         ${C.clients.map((c) => `
         <li>
-          <img src="${esc(c.logo)}" alt="" width="300" height="300" loading="lazy">
+          ${siteLink(c, `<img src="${esc(c.logo)}" alt="" width="300" height="300" loading="lazy">`)}
           <div>
             <h2>${esc(c.name)}</h2>
             <p class="term">${esc(c.term)}</p>
@@ -139,7 +142,7 @@ function teamHTML() {
     <div class="wrap section">
       ${C.practices.map((p) => `
       <section class="team">
-        <h2>${p.logo ? `<img src="${esc(p.logo)}" alt="${esc(p.logoAlt)}" width="288" height="288">` : ''}${esc(p.name)}</h2>
+        <h2>${p.logo ? siteLink(p, `<img src="${esc(p.logo)}" alt="${esc(p.logoAlt)}" width="288" height="288">`) : ''}${esc(p.name)}</h2>
         <ul class="people">
           ${C.members.filter((m) => m.team === p.name).map((m) => `
           <li>${memberCard(m)}</li>`).join('')}
